@@ -5,9 +5,9 @@
 <!-- ![](https://i.ibb.co/Swrnt2R/Header-Github.png) -->
 
 
-Skills: JS / GO / Figma / Python
+Skills: JS / GO / JavaScript / Python
 
-Framework: Frappe / Vue / Go Fiber / Go Echo / Flask
+Framework: Frappe / Vue / Go Fiber / Go Echo / Flask / React / Lumen
 
 ## I'm a fresh graduate Software Engineer from the Indonesian University of Education.
 - 🏫  I'm currently finish my studies as a software engineering.
